@@ -1,8 +1,8 @@
 <h1 align="center">Werley Almeida</h1>
 <p align="center"><strong>Desenvolvimento de software · Tecnologia · Projetos web</strong></p>
 <p align="center">
-  <a href="https://github.com/reeysntj">Perfil GitHub</a> ·
-  <a href="https://github.com/reeysntj?tab=repositories">Repositórios</a>
+  <a href="https://github.com/werleyalmeida">Perfil GitHub</a> ·
+  <a href="https://github.com/werleyalmeida?tab=repositories">Repositórios</a>
 </p>
 
 ---
@@ -22,7 +22,7 @@ Este espaço reúne meus projetos de software, estudos e experimentos em tecnolo
 
 ## Projeto em destaque
 
-### [Arsenal Airsoft BR](https://github.com/reeysntj/arsenal-airsoft-br)
+### [Arsenal Airsoft BR](https://github.com/werleyalmeida/arsenal-airsoft-br)
 
 Aplicação web em desenvolvimento, com interface em HTML, CSS e JavaScript, servidor Node.js e armazenamento em JSON. A documentação e a revisão técnica estão disponíveis no repositório.
 
@@ -35,7 +35,7 @@ Aplicação web em desenvolvimento, com interface em HTML, CSS e JavaScript, ser
 
 ## Atividade
 
-Acompanhe as contribuições e os projetos públicos diretamente no [perfil GitHub](https://github.com/reeysntj).
+Acompanhe as contribuições e os projetos públicos diretamente no [perfil GitHub](https://github.com/werleyalmeida).
 
 ---
 
