@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="title desc">
+<title id="title">Werley Almeida — Desenvolvimento de software e soluções digitais</title>
+<desc id="desc">Identidade visual empresarial em verde, branco e ciano.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#103c36"/><stop offset="1" stop-color="#125467"/></linearGradient><linearGradient id="accent"><stop stop-color="#a7f3d0"/><stop offset="1" stop-color="#67e8f9"/></linearGradient></defs>
+<rect width="1120" height="300" rx="20" fill="url(#bg)"/>
+<path d="M790 0H1120V300H950L790 140Z" fill="#ffffff" opacity=".035"/>
+<path d="M900 0H1120V300H1070L900 130Z" fill="#a7f3d0" opacity=".065"/>
+<path d="M760 26H1080M760 274H1080" stroke="#a7f3d0" stroke-opacity=".24"/>
+<rect x="53" y="48" width="6" height="170" rx="3" fill="url(#accent)"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="80" y="72" fill="#a7f3d0" font-size="15" font-weight="600" letter-spacing="3">PORTFÓLIO PROFISSIONAL</text>
+<text x="78" y="138" fill="#ffffff" font-size="60" font-weight="700">Werley Almeida</text>
+<text x="81" y="178" fill="#d7f9f0" font-size="25">Desenvolvimento de software e soluções digitais</text>
+<text x="81" y="215" fill="#bce5e2" font-size="19">Ideias em prática. Código com propósito.</text>
+<text x="81" y="268" fill="#a7f3d0" font-size="16" font-weight="600">@werleyalmeida</text>
+<rect x="853" y="70" width="162" height="162" rx="28" fill="#ffffff" fill-opacity=".07" stroke="#a7f3d0" stroke-opacity=".6"/>
+<path d="M878 116L897 181L934 132L970 181L991 116" fill="none" stroke="url(#accent)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M901 199H968" stroke="#67e8f9" stroke-width="3" stroke-linecap="round"/>
+</g></svg>
