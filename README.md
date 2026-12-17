@@ -1,17 +1,17 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Werley Almeida — Aspiring Software Engineer | Desenvolvimento de software e soluções digitais" width="100%">
+  <img src="./assets/banner.svg" alt="Werley Almeida — Software Engineer | Desenvolvimento de software e soluções digitais" width="100%">
 </p>
 
 <p align="center">
-  <strong>Software Engineering em formação</strong> · Desenvolvimento Web · Aprendizado contínuo
+  <strong>Engenharia de Software em formação</strong> · Desenvolvimento Web · Aprendizado contínuo
 </p>
 
 <p align="center">
-  <a href="#sobre-mim"><strong>Sobre mim</strong></a> &nbsp;·&nbsp;
-  <a href="#projetos-em-destaque"><strong>Projetos</strong></a> &nbsp;·&nbsp;
-  <a href="#tecnologias"><strong>Tecnologias</strong></a> &nbsp;·&nbsp;
-  <a href="#minha-evolucao"><strong>Evolução</strong></a> &nbsp;·&nbsp;
-  <a href="#vamos-conversar"><strong>Contato</strong></a>
+  <a href="#sobre-mim"><img src="./assets/nav/sobre-mim.svg" alt="Sobre mim" width="154" height="46"></a>
+  <a href="#projetos-em-destaque"><img src="./assets/nav/projetos.svg" alt="Projetos" width="154" height="46"></a>
+  <a href="#tecnologias"><img src="./assets/nav/tecnologias.svg" alt="Tecnologias" width="154" height="46"></a>
+  <a href="#minha-evolução"><img src="./assets/nav/evolucao.svg" alt="Evolução" width="154" height="46"></a>
+  <a href="#vamos-conversar"><img src="./assets/nav/contato.svg" alt="Contato" width="154" height="46"></a>
 </p>
 
 ---
@@ -20,7 +20,7 @@
 
 > **Ideias em prática. Código com propósito. Engenharia de software como objetivo.**
 
-Sou **Werley Almeida**, desenvolvedor em formação e futuro engenheiro de software (*Aspiring Software Engineer*). Tenho interesse em transformar desafios em aplicações web funcionais, combinando lógica, criatividade e organização.
+Sou **Werley Almeida**, desenvolvedor em formação e futuro engenheiro de software. Tenho interesse em transformar desafios em aplicações web funcionais, combinando lógica, criatividade e organização.
 
 Meu objetivo profissional é construir soluções confiáveis, sustentáveis e fáceis de evoluir, consolidando conhecimentos em arquitetura de software, qualidade de código, requisitos, testes e desenvolvimento colaborativo.
 
