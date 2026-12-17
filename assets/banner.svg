@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="270" viewBox="0 0 1120 270" role="img" aria-labelledby="title desc">
-<title id="title">Werley Almeida | Aspiring Software Engineer</title>
+<title id="title">Werley Almeida | Software Engineer</title>
 <desc id="desc">Portfólio profissional de desenvolvimento de software e engenharia de software em formação.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#09171d"/><stop offset="1" stop-color="#123e43"/></linearGradient>
@@ -15,9 +15,9 @@
   <g fill="none" stroke="#7cffb2" stroke-opacity=".12"><path d="M730 0L1000 270M795 0L1065 270M860 0L1130 270"/><path d="M790 27H1080V60M790 243H1080V210"/></g>
   <rect x="48" y="35" width="5" height="199" rx="2.5" fill="url(#accent)"/>
   <g font-family="Segoe UI, Arial, sans-serif">
-    <text x="75" y="57" fill="#7cffb2" font-size="15" font-weight="600" letter-spacing="3">PORTFÓLIO PROFISSIONAL / 01</text>
+    <text x="75" y="57" fill="#7cffb2" font-size="15" font-weight="600" letter-spacing="3">PORTFÓLIO PROFISSIONAL</text>
     <text x="72" y="119" fill="#f0f6fc" font-size="60" font-weight="700">Werley Almeida</text>
-    <text x="75" y="160" fill="#82f1e8" font-size="27" font-weight="600">Aspiring Software Engineer</text>
+    <text x="75" y="160" fill="#82f1e8" font-size="27" font-weight="600">Software Engineer</text>
     <text x="75" y="192" fill="#d1e6e8" font-size="20">Desenvolvimento de software e soluções digitais</text>
     <circle cx="80" cy="226" r="4" fill="#7cffb2"/>
     <text x="94" y="231" fill="#a5c9cc" font-size="15">Aprendizado contínuo • Código com propósito</text>
