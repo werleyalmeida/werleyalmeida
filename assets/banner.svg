@@ -1,19 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="title desc">
-<title id="title">Werley Almeida — Desenvolvimento de software e soluções digitais</title>
-<desc id="desc">Identidade visual empresarial em verde, branco e ciano.</desc>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#103c36"/><stop offset="1" stop-color="#125467"/></linearGradient><linearGradient id="accent"><stop stop-color="#a7f3d0"/><stop offset="1" stop-color="#67e8f9"/></linearGradient></defs>
-<rect width="1120" height="300" rx="20" fill="url(#bg)"/>
-<path d="M790 0H1120V300H950L790 140Z" fill="#ffffff" opacity=".035"/>
-<path d="M900 0H1120V300H1070L900 130Z" fill="#a7f3d0" opacity=".065"/>
-<path d="M760 26H1080M760 274H1080" stroke="#a7f3d0" stroke-opacity=".24"/>
-<rect x="53" y="48" width="6" height="170" rx="3" fill="url(#accent)"/>
-<g font-family="Segoe UI, Arial, sans-serif">
-<text x="80" y="72" fill="#a7f3d0" font-size="15" font-weight="600" letter-spacing="3">PORTFÓLIO PROFISSIONAL</text>
-<text x="78" y="138" fill="#ffffff" font-size="60" font-weight="700">Werley Almeida</text>
-<text x="81" y="178" fill="#d7f9f0" font-size="25">Desenvolvimento de software e soluções digitais</text>
-<text x="81" y="215" fill="#bce5e2" font-size="19">Ideias em prática. Código com propósito.</text>
-<text x="81" y="268" fill="#a7f3d0" font-size="16" font-weight="600">@werleyalmeida</text>
-<rect x="853" y="70" width="162" height="162" rx="28" fill="#ffffff" fill-opacity=".07" stroke="#a7f3d0" stroke-opacity=".6"/>
-<path d="M878 116L897 181L934 132L970 181L991 116" fill="none" stroke="url(#accent)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M901 199H968" stroke="#67e8f9" stroke-width="3" stroke-linecap="round"/>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="270" viewBox="0 0 1120 270" role="img" aria-labelledby="title desc">
+<title id="title">Werley Almeida | Aspiring Software Engineer</title>
+<desc id="desc">Portfólio profissional de desenvolvimento de software e engenharia de software em formação.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#09171d"/><stop offset="1" stop-color="#123e43"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7cffb2"/><stop offset="1" stop-color="#00d9ff"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#00d9ff" stop-opacity=".15"/><stop offset="1" stop-color="#00d9ff" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#82e8dc" stroke-opacity=".055"/></pattern>
+  <clipPath id="clip"><rect width="1120" height="270" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="1120" height="270" fill="url(#bg)"/>
+  <rect width="1120" height="270" fill="url(#grid)"/>
+  <ellipse cx="945" cy="135" rx="320" ry="220" fill="url(#halo)"/>
+  <g fill="none" stroke="#7cffb2" stroke-opacity=".12"><path d="M730 0L1000 270M795 0L1065 270M860 0L1130 270"/><path d="M790 27H1080V60M790 243H1080V210"/></g>
+  <rect x="48" y="35" width="5" height="199" rx="2.5" fill="url(#accent)"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="75" y="57" fill="#7cffb2" font-size="15" font-weight="600" letter-spacing="3">PORTFÓLIO PROFISSIONAL / 01</text>
+    <text x="72" y="119" fill="#f0f6fc" font-size="60" font-weight="700">Werley Almeida</text>
+    <text x="75" y="160" fill="#82f1e8" font-size="27" font-weight="600">Aspiring Software Engineer</text>
+    <text x="75" y="192" fill="#d1e6e8" font-size="20">Desenvolvimento de software e soluções digitais</text>
+    <circle cx="80" cy="226" r="4" fill="#7cffb2"/>
+    <text x="94" y="231" fill="#a5c9cc" font-size="15">Aprendizado contínuo • Código com propósito</text>
+    <rect x="866" y="53" width="166" height="166" rx="34" fill="#0d252b" fill-opacity=".92" stroke="#71e8dc" stroke-opacity=".55"/>
+    <rect x="874" y="61" width="150" height="150" rx="27" fill="none" stroke="#00d9ff" stroke-opacity=".16"/>
+    <path d="M890 104L910 165L949 116L987 165L1008 104" fill="none" stroke="url(#accent)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M917 184H981" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+    <text x="949" y="245" text-anchor="middle" fill="#a5e4df" font-size="13" letter-spacing=".7">@werleyalmeida</text>
+  </g>
+</g>
+</svg>
