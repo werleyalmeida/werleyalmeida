@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Engenharia de Software em formação</strong> · Desenvolvimento Web · Aprendizado contínuo
+  <strong>Engenheiro de Software em formação</strong> · Desenvolvimento Web · Aprendizado contínuo
 </p>
 
 <p align="center">
